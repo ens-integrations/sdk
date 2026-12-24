@@ -18,7 +18,7 @@
     "@turnkey/http": "workspace:*",
     "@turnkey/sdk-server": "workspace:*",
     "dotenv": "16.0.3",
-    "ethers": "6.15.0",
+    "ethers": "6.17.0",
     "prompts": "2.4.2"
   },
   "devDependencies": {

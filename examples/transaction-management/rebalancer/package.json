@@ -15,6 +15,6 @@
     "@turnkey/sdk-server": "workspace:*",
     "@turnkey/sdk-types": "workspace:*",
     "dotenv": "16.0.3",
-    "ethers": "6.15.0"
+    "ethers": "6.17.0"
   }
 }
